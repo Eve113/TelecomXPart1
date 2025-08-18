@@ -144,9 +144,12 @@ Conjunto de insights accionables para apoyar la toma de decisiones estratégicas
 ## 👤 Autor
 
 📌 Evelyn Pareja Rios
+
 🔹 Estudiante del programa ONE - Alura
-🔹 Enfoque en análisis de datos, bases de datos y ciberseguridad
-🔹 Contacto: []
+
+🔹 Enfoque en análisis de datos
+
+🔹 Contacto: [https://www.linkedin.com/in/evelynparejarios]
 
 
 
